@@ -16,7 +16,7 @@
 
 ## 👋 About me
 
-- Junior software developer with close to 1 year of hands-on experience.
+- Junior full-stack .NET developer, with a professional internship at the Santa Cruz Government (January–April 2026).
 - Specializing in back-end with **C# and .NET**: REST APIs, JWT, data migration and sync.
 - Front-end with **Angular, React and Tailwind CSS**: reusable, responsive components.
 - I care about clean architecture: N-layer, modular monolith, hexagonal.

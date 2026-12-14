@@ -16,7 +16,7 @@
 
 ## 👋 Sobre mí
 
-- Desarrollador de software junior con cerca de 1 año de experiencia práctica.
+- Desarrollador full-stack .NET junior, con prácticas profesionales en la Gobernación de Santa Cruz (enero–abril 2026).
 - Me especializo en back-end con **C# y .NET**: APIs REST, JWT, migración y sincronización de datos.
 - En front-end trabajo con **Angular, React y Tailwind CSS**: componentes reutilizables y responsive.
 - Me importa la arquitectura limpia: N capas, monolito modular, hexagonal.
